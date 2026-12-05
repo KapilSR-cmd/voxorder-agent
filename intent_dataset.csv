@@ -1,0 +1,17 @@
+text,intent
+I want to order 2 cold coffee and 1 garlic bread,place_order
+Send me a margherita pizza,place_order
+Can I get 3 masala chai and 2 paneer tikka wrap,place_order
+Book an order for 1 chocolate brownie,place_order
+Please place an order for 2 margherita pizza,place_order
+I would like to buy 1 cold coffee,place_order
+What are your store timings,ask_faq
+When do you open and close,ask_faq
+Do you deliver to my location and what is the delivery charge,ask_faq
+Can I pay using UPI or cash on delivery,ask_faq
+What is your refund and cancellation policy,ask_faq
+Is delivery free,ask_faq
+Show me the menu,check_menu
+What items do you have available,check_menu
+How much does a margherita pizza cost,check_menu
+List your food items and prices,check_menu

@@ -1,0 +1,29 @@
+{
+  "store_name": "Bean & Byte Cafe",
+  "menu": {
+    "margherita pizza": 249,
+    "paneer tikka wrap": 179,
+    "cold coffee": 129,
+    "masala chai": 69,
+    "garlic bread": 119,
+    "chocolate brownie": 149
+  },
+  "faqs": [
+    {
+      "question": "What are your opening hours and store timings?",
+      "answer": "Bean & Byte Cafe is open daily from 9:00 AM to 11:00 PM."
+    },
+    {
+      "question": "Do you offer home delivery and what is the delivery fee?",
+      "answer": "Yes, we deliver within a 6 km radius. Delivery is free on orders above ₹299, otherwise ₹40 applies."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept UPI, debit/credit cards, net banking, and Cash on Delivery (COD)."
+    },
+    {
+      "question": "Can I cancel or get a refund on my order?",
+      "answer": "Orders can be cancelled within 5 minutes of placement for a full refund."
+    }
+  ]
+}
