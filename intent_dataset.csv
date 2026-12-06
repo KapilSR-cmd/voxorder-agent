@@ -5,13 +5,122 @@ Can I get 3 masala chai and 2 paneer tikka wrap,place_order
 Book an order for 1 chocolate brownie,place_order
 Please place an order for 2 margherita pizza,place_order
 I would like to buy 1 cold coffee,place_order
+Grab me two cold coffees and a brownie,place_order
+I'll take one margherita pizza and two garlic breads,place_order
+Order 4 masala chai right now,place_order
+Can you send over a paneer tikka wrap,place_order
+Put in an order for two pizzas,place_order
+Get me a couple of cold coffees,place_order
+I'd like to order three chocolate brownies,place_order
+Place an order for 1 paneer wrap and 1 masala chai,place_order
+Buy 2 garlic bread and 1 margherita pizza,place_order
+Deliver 2 cold coffee to my address,place_order
+Can I order one cheese pizza please,place_order
+I want two masala chais and a garlic bread,place_order
+Make an order for 1 margherita pizza,place_order
+Let me order 3 cold coffee,place_order
+Add 2 chocolate brownie to my order,place_order
+Also add 1 paneer tikka wrap to my cart,place_order
+Add another cold coffee please,place_order
+Include 1 garlic bread as well,place_order
+Can you also add a margherita pizza,place_order
+Remove cold coffee from my cart,place_order
+Delete garlic bread from the order,place_order
+Clear my cart,place_order
+What is in my cart right now,place_order
+Show my current cart items,place_order
+I feel like having a paneer tikka wrap order one for me,place_order
+Send 1 garlic bread and 2 cold coffee,place_order
+Could you book 2 margherita pizzas for me,place_order
+I need 5 masala chai for the office,place_order
+Please send one brownie and one cold coffee,place_order
+Order a pizza and a garlic bread,place_order
+Want to place an order for two wraps,place_order
+Get one cold coffee and one chocolate brownie,place_order
+I am ordering 2 paneer tikka wraps,place_order
+I'll have a margherita pizza and a masala chai,place_order
+Show me the menu,check_menu
+What items do you have available,check_menu
+How much does a margherita pizza cost,check_menu
+List your food items and prices,check_menu
+What's on the menu today,check_menu
+Can I see what you serve,check_menu
+What can I eat here,check_menu
+I'm hungry what options do you have,check_menu
+Tell me what dishes you sell,check_menu
+Do you have any cold beverages or coffee,check_menu
+Got anything sweet or desserts,check_menu
+What kind of food is available,check_menu
+Share your full price list,check_menu
+What are the prices of your snacks and drinks,check_menu
+Show all available dishes,check_menu
+What do you guys serve at this cafe,check_menu
+Let me check your food catalog,check_menu
+Any recommendations on what to eat,check_menu
+What beverages are on your list,check_menu
+Do you serve pizza or wraps,check_menu
+How much is cold coffee and garlic bread,check_menu
+Display the cafe menu please,check_menu
+What are my food choices,check_menu
+Can you list everything you offer,check_menu
+Tell me the cost of paneer tikka wrap,check_menu
+What hot drinks do you have,check_menu
+Is there anything under 150 rupees,check_menu
+Show me the snacks and desserts,check_menu
+What items can I order right now,check_menu
+Give me the menu card,check_menu
+What is good to eat here,check_menu
+Do you have brownies or sides,check_menu
+Check menu items and rates,check_menu
+Let me browse your dishes,check_menu
+What food varieties do you offer,check_menu
 What are your store timings,ask_faq
 When do you open and close,ask_faq
 Do you deliver to my location and what is the delivery charge,ask_faq
 Can I pay using UPI or cash on delivery,ask_faq
 What is your refund and cancellation policy,ask_faq
 Is delivery free,ask_faq
-Show me the menu,check_menu
-What items do you have available,check_menu
-How much does a margherita pizza cost,check_menu
-List your food items and prices,check_menu
+How late are you open at night,ask_faq
+What time does the cafe open in the morning,ask_faq
+How much is the shipping or delivery fee,ask_faq
+What is the minimum order for free delivery,ask_faq
+How long does home delivery take,ask_faq
+Which areas or radius do you deliver to,ask_faq
+Do you accept GPay PhonePe or credit cards,ask_faq
+Is cash on delivery available,ask_faq
+How can I cancel an order I just placed,ask_faq
+Will I get a refund if I cancel my order,ask_faq
+Is your kitchen 100 percent vegetarian,ask_faq
+Do you serve Jain food without onion and garlic,ask_faq
+Where is Bean and Byte Cafe located,ask_faq
+What is your store address,ask_faq
+How do I contact customer support,ask_faq
+Give me your phone number for help,ask_faq
+Do you offer discounts on bulk or party orders,ask_faq
+Can I book corporate catering or large orders,ask_faq
+Are you open on Sundays and holidays,ask_faq
+How many minutes for delivery,ask_faq
+Do you take online payments,ask_faq
+What are your operating hours,ask_faq
+Is there any delivery cost below 299,ask_faq
+Can I modify my order after booking,ask_faq
+Are your dishes pure veg,ask_faq
+Tell me about your delivery rules,ask_faq
+How do refunds work here,ask_faq
+What is the cafe location in Noida,ask_faq
+Any bulk order discount available,ask_faq
+Hi,greeting
+Hello there,greeting
+Hey,greeting
+Good morning,greeting
+Good evening,greeting
+Who are you,greeting
+What can you do for me,greeting
+How does this assistant work,greeting
+Help me get started,greeting
+Hey bot,greeting
+Namaste,greeting
+Hi can you help me,greeting
+What services do you provide,greeting
+Hello assistant,greeting
+Good afternoon,greeting

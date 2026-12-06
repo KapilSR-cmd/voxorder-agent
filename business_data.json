@@ -1,29 +1,108 @@
 {
   "store_name": "Bean & Byte Cafe",
-  "menu": {
-    "margherita pizza": 249,
-    "paneer tikka wrap": 179,
-    "cold coffee": 129,
-    "masala chai": 69,
-    "garlic bread": 119,
-    "chocolate brownie": 149
+  "tagline": "Freshly Brewed & Baked Daily",
+  "delivery_policy": {
+    "free_above_inr": 299,
+    "fee_inr": 40,
+    "radius_km": 6,
+    "estimated_mins": "30-40 mins"
   },
+  "menu": [
+    {
+      "id": "ITEM-01",
+      "name": "Margherita Pizza",
+      "category": "Mains",
+      "price": 249,
+      "description": "Hand-stretched sourdough crust with San Marzano tomato sauce, fresh mozzarella, and basil.",
+      "tags": ["veg", "bestseller"],
+      "requires_sauce": true,
+      "sauce_options": ["Chilli Oregano Dip", "Cheesy Jalapeno Dip", "Marinara Sauce", "No Sauce"],
+      "aliases": ["margherita pizza", "margherita", "cheese pizza", "pizza", "pizzas"]
+    },
+    {
+      "id": "ITEM-02",
+      "name": "Paneer Tikka Wrap",
+      "category": "Mains",
+      "price": 179,
+      "description": "Char-grilled smoky cottage cheese cubes, mint chutney, and crunchy slaw in a whole-wheat tortilla.",
+      "tags": ["veg", "spicy", "bestseller"],
+      "requires_sauce": true,
+      "sauce_options": ["Mint Chutney", "Tandoori Mayo", "Garlic Mayo", "No Sauce"],
+      "aliases": ["paneer tikka wrap", "paneer wrap", "tikka wrap", "wrap", "wraps"]
+    },
+    {
+      "id": "ITEM-03",
+      "name": "Cold Coffee",
+      "category": "Beverages",
+      "price": 129,
+      "description": "Slow-steeped Arabica espresso blended with chilled milk and dark cocoa.",
+      "tags": ["veg", "cold", "bestseller"],
+      "requires_sauce": false,
+      "sauce_options": [],
+      "aliases": ["cold coffee", "iced coffee", "frappe", "coffee", "coffees"]
+    },
+    {
+      "id": "ITEM-04",
+      "name": "Masala Chai",
+      "category": "Beverages",
+      "price": 69,
+      "description": "Assam black tea simmered with crushed cardamom, ginger, and fresh milk.",
+      "tags": ["veg", "hot"],
+      "requires_sauce": false,
+      "sauce_options": [],
+      "aliases": ["masala chai", "ginger tea", "chai", "tea", "chais"]
+    },
+    {
+      "id": "ITEM-05",
+      "name": "Garlic Bread",
+      "category": "Sides & Desserts",
+      "price": 119,
+      "description": "Toasted herb-butter baguette slices topped with roasted garlic and melted cheddar.",
+      "tags": ["veg", "side"],
+      "requires_sauce": true,
+      "sauce_options": ["Cheesy Jalapeno Dip", "Garlic Herb Butter", "Marinara Sauce", "No Sauce"],
+      "aliases": ["garlic bread", "cheesy garlic bread", "bread", "breads"]
+    },
+    {
+      "id": "ITEM-06",
+      "name": "Chocolate Brownie",
+      "category": "Sides & Desserts",
+      "price": 149,
+      "description": "Warm fudgy Belgian dark chocolate brownie served with roasted walnut crumble.",
+      "tags": ["veg", "dessert", "sweet"],
+      "requires_sauce": false,
+      "sauce_options": [],
+      "aliases": ["chocolate brownie", "fudge brownie", "brownie", "brownies", "dessert"]
+    }
+  ],
   "faqs": [
     {
-      "question": "What are your opening hours and store timings?",
-      "answer": "Bean & Byte Cafe is open daily from 9:00 AM to 11:00 PM."
+      "question": "What are your opening hours, store timings, and closing time?",
+      "answer": "Bean & Byte Cafe is open daily from 9:00 AM to 11:00 PM, including weekends and public holidays."
     },
     {
-      "question": "Do you offer home delivery and what is the delivery fee?",
-      "answer": "Yes, we deliver within a 6 km radius. Delivery is free on orders above ₹299, otherwise ₹40 applies."
+      "question": "Do you offer home delivery, what is the delivery charge, and when is delivery free?",
+      "answer": "Yes! We deliver within a 6 km radius in 30 to 40 minutes. Delivery is free on orders above 299 rupees; otherwise, a flat 40 rupees fee applies."
     },
     {
-      "question": "What payment methods do you accept?",
-      "answer": "We accept UPI, debit/credit cards, net banking, and Cash on Delivery (COD)."
+      "question": "What payment methods do you accept? Can I pay via UPI, card, or cash on delivery?",
+      "answer": "We accept all UPI apps like GPay, PhonePe, and Paytm, credit or debit cards, net banking, and Cash on Delivery."
     },
     {
-      "question": "Can I cancel or get a refund on my order?",
-      "answer": "Orders can be cancelled within 5 minutes of placement for a full refund."
+      "question": "Can I cancel or modify my order, and what is your refund policy?",
+      "answer": "Orders can be cancelled or modified within 5 minutes of placement for a 100 percent instant refund."
+    },
+    {
+      "question": "Is your menu 100% vegetarian or do you have Jain and allergen-friendly options?",
+      "answer": "Yes, Bean & Byte Cafe is a 100 percent vegetarian kitchen. No-onion, no-garlic Jain preparation is available on request."
+    },
+    {
+      "question": "Where is your cafe located and how can I contact customer support?",
+      "answer": "We are located at Sector 62, Noida, Block B High Street. For urgent order support, call our desk at +91-98765-43210."
+    },
+    {
+      "question": "Do you take bulk orders, party catering, or corporate snack boxes?",
+      "answer": "Yes, we offer 15 percent off on bulk orders above 2,000 rupees when booked at least 4 hours in advance."
     }
   ]
 }

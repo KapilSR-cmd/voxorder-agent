@@ -1,0 +1,28 @@
+{
+  "selected_model": "Multinomial Naive Bayes",
+  "dataset_size": 125,
+  "num_intents": 4,
+  "benchmarks": [
+    {
+      "model": "Multinomial Naive Bayes",
+      "cv_f1_mean": 0.7626,
+      "test_accuracy": 0.8,
+      "test_f1": 0.8313,
+      "latency_ms": 0.074
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_f1_mean": 0.6463,
+      "test_accuracy": 0.76,
+      "test_f1": 0.7694,
+      "latency_ms": 0.091
+    },
+    {
+      "model": "Calibrated Linear SVM",
+      "cv_f1_mean": 0.7608,
+      "test_accuracy": 0.76,
+      "test_f1": 0.7677,
+      "latency_ms": 0.135
+    }
+  ]
+}
